@@ -1,0 +1,12 @@
+{
+  "name": "tiny-wins",
+  "private": true,
+  "description": "ADHD-friendly to-do app (no build step). This file only exists for the automated tests.",
+  "scripts": {
+    "test": "playwright test",
+    "serve": "node tests/serve.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0"
+  }
+}
