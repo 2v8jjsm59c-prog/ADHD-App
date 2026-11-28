@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    { "id": "t1", "title": "Renew passport", "created": 1759300000000, "today": true, "steps": [], "imp": 3, "urg": 3 },
+    { "id": "t2", "title": "Switch energy supplier", "created": 1759200000000, "today": false,
+      "steps": [ { "id": "s1", "title": "Find last bill", "done": true }, { "id": "s2", "title": "Compare tariffs", "done": false } ],
+      "imp": 2, "effort": 3, "short": "Energy switch" },
+    { "id": "t3", "title": "Chase dental insurance refund", "created": 1759100000000, "today": false, "steps": [], "urg": 2 },
+    { "id": "t4", "title": "Call mum", "created": 1759000000000, "today": false, "steps": [], "effort": 1 }
+  ],
+  "log": [
+    { "id": "l1", "title": "Find last bill", "parent": "Switch energy supplier", "kind": "step", "at": 1759400000000, "day": "2025-10-02", "xp": 10 },
+    { "id": "l2", "title": "Book haircut", "parent": null, "kind": "task", "at": 1759300000000, "day": "2025-10-01", "xp": 25 },
+    { "id": "l3", "title": "Find last bill", "parent": "Switch energy supplier", "kind": "start", "at": 1759399000000, "day": "2025-10-02", "xp": 5 }
+  ],
+  "xp": 40,
+  "streak": { "last": "2025-10-02", "count": 2 },
+  "settings": { "goal": 3, "sound": false, "sort": "smart" },
+  "focus": null
+}

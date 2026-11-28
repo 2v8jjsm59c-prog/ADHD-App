@@ -49,3 +49,28 @@ Use **Wins → Export backup** now and then. Data lives on one device and is los
 
 - `index.html`: the whole app (UI, logic, styles)
 - `manifest.json`, `sw.js`, `icon*`: these let it install to your home screen and work offline
+
+## Documents
+
+- [Roadmap](docs/ROADMAP.md): the plan from Tiny Wins to Personal Chief of Staff
+- [Backup and recovery](docs/BACKUP_AND_RECOVERY.md): how to protect your tasks, and restore the app or data
+- [Data model](docs/DATA_MODEL.md): how tasks are stored now, and the proposed v2 with accountability
+- [Moving to Cloudflare](docs/CLOUDFLARE_SETUP.md): what's needed from you for private hosting
+
+## Automated tests
+
+The tests open the app in an iPhone-sized browser and check every feature: capture, paste a list, steps,
+Today, editing, ratings and sorting, Overview, search, Focus mode, backup export/import, layout, and that
+data saved by the current version still loads. They run automatically on GitHub for every change
+(the **Tests** check on a pull request).
+
+To run them on a computer with Node.js 22:
+
+```
+npm ci
+npx playwright install chromium
+npm test
+```
+
+`npm run serve` serves the app locally at http://localhost:4173.
+
